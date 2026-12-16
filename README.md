@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @ZByte16
-- 👀 I’m interested in game development **AND** modding
+- 👀 I’m interested in game development and modding
 - 💻 I like making Desktop programs
 - ✨ I’m looking to collaborate on basically any game or technology used in game development
 - 📫 How to reach me: don't
