@@ -2,7 +2,7 @@
 - 👀 I’m interested in game development **AND** modding
 - 💻 I like making Desktop programs
 - ✨ I’m looking to collaborate on basically any game or technology used in game development
-- 📫 How to reach me: u can DM me on discord
+- 📫 How to reach me: don't
 - ⚡ Languages: C#(Favorite language), Java, web basics, python, lua, still learning c++
 
 <!---
